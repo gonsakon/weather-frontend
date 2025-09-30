@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高雄天氣預報</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤️ 高雄天氣預報</h1>
+            <div id="updateTime" class="update-time">載入中...</div>
+        </header>
+
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>正在載入天氣資料...</p>
+        </div>
+
+        <div id="error" class="error" style="display: none;">
+            <p>❌ 無法載入天氣資料，請稍後再試</p>
+            <button onclick="fetchWeather()">重新載入</button>
+        </div>
+
+        <div id="weatherContainer" class="weather-container" style="display: none;">
+            <!-- 天氣卡片將在這裡動態生成 -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
